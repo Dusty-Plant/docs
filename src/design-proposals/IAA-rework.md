@@ -23,6 +23,8 @@ COOs are essentially NT propagandists, putting up propaganda posters on the wall
 COOs will also spread the love and care nanoTrasen feels for its crew, using team building activities within departments.
 Finally, COOs will be given the responsibility of enforcing the Rules of Common Life on NT stations, as well as enforcing SOP within and without departments, with the help of a ticket printer that will penalize disobedient crew. 
 
+Addemdum: If the NT colonial law and procedure changes go through, COOs (formally IAAs) will be important for trials, playing the part of prosecution. This can be an additional duty that their SOP would outlign.
+
 ### Propaganda posters
 COOs will spawn with a box of 15 NT propaganda posters and 15 Anti-union posters to stick to the walls of the station, in places they deem pertinent.
 The NT propaganda posters are chosen from a random pool of pro-NT posters such as those that already spawn in maps, ideally with new ones exclusive to the COOs.
